@@ -7,6 +7,17 @@ import share3 from "@/assets/optimized/insight-3-share.jpg.asset.json";
 
 export const insightArticles = [
   {
+    slug: "check-dubai-building-sale-prices", title: "How to Check a Dubai Building's Real Sale Prices Before You Buy", seoTitle: "Check Dubai Sale Prices | DLD, REST, DXBinteract", category: "Market data", image: insight1, share: share1.url, date: "2026-11-30", dateLabel: "30 November 2026",
+    excerpt: "Asking prices are what sellers hope for. Here is how to look up registered sale prices for a Dubai building using DLD open data, Dubai REST and DXBinteract.",
+    sections: [
+      { heading: "Why asking prices are not enough", text: "Listing portals show what sellers want, not what buyers paid. The Dubai Land Department (DLD) records the price of every registered sale, which makes it the better benchmark for a specific building. Checking those records before you make an offer helps you judge whether a price is in line with recent deals." },
+      { heading: "Start with DLD open data", text: "The Open Data section of the DLD website has a free transactions search. You set a date range and can filter by transaction type, ready or off-plan, area, usage and property type, and results show the amount, size in square metres, rooms, master project and project, with a CSV download. Choose Sales as the transaction type, because the same search also returns mortgages and gifts; as of November 2026 the page says previous years' data is on Digital Dubai's data portal." },
+      { heading: "Use the Dubai REST app on your phone", text: "Dubai REST is DLD's free official app. Its December 2025 update notes that the Real Estate Transaction service shows the latest five sale transactions for residential properties in freehold areas, and the app also offers the Rental Index, title deed verification and a directory of licensed brokers. Login is through UAE Pass, or title deed details for foreign owners." },
+      { heading: "Browse sales on DXBinteract", text: "DXBinteract is a free third-party platform built on DLD open data that lets you browse sales by area and project. Its methodology notes that sales reports exclude mortgage registrations, refinancing and gift transfers, and that the size shown is the transaction size, which may not be the full property size. Treat it as a convenient view of official data and cross-check anything important against DLD." },
+      { heading: "Read the numbers carefully", text: "Compare like with like: the same building or project, similar size, bedrooms, floor and view, sold within the last several months. Work in price per square foot (one square metre is about 10.76 sq ft), keep ready and off-plan sales separate, and ignore one-off outliers in favour of the overall pattern. Registered prices show what happened in the past and do not predict future values; if you would like help pulling and comparing recent sales for a building you are considering, use the enquiry form below." },
+    ],
+  },
+  {
     slug: "ready-vs-off-plan-dubai-2026", title: "Ready vs Off-Plan in 2026: What the DLD Numbers Say", seoTitle: "Ready vs Off-Plan Dubai 2026 | DLD Data", category: "Market data", image: insight3, share: share3.url, date: "2026-11-26", dateLabel: "26 November 2026",
     excerpt: "Off-plan still leads Dubai sales by count, but ready homes took a bigger share of the money in Q3 2026. Here is how to read the split.",
     sections: [
