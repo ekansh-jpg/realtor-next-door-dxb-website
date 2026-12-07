@@ -25,7 +25,7 @@ const InstagramEmbed = ({ url, title, image, eager }: Props) => (
     {image ? (
       <img
         src={image}
-        alt=""
+        alt={`${title} — Instagram reel by Ekansh Kinger`}
         loading={eager ? "eager" : "lazy"}
         decoding="async"
         width={720}

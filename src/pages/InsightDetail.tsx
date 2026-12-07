@@ -17,10 +17,10 @@ export default function InsightDetail() {
   const path = `/dubai-insights/${article.slug}`;
   const whatsapp = `https://wa.me/971544590555?text=${encodeURIComponent(`Hi Ekansh, I'd like a shortlist matched to my budget. I read ${article.title} on your website.`)}`;
   return <div className="min-h-screen bg-background pb-16 md:pb-0">
-    <Seo title={article.seoTitle} description={article.excerpt} path={path} image={article.share} type="article"
+    <Seo title={article.seoTitle} description={article.excerpt} path={path} image={article.image} type="article"
       breadcrumbs={[{ name: "Dubai Insights", path: "/dubai-insights" }, { name: article.title, path }]}
       schema={{ "@context": "https://schema.org", "@type": "Article", headline: article.title, description: article.excerpt,
-        image: `${SITE_URL}${article.share}`, datePublished: article.date, dateModified: article.date,
+        image: `${SITE_URL}${article.image}`, datePublished: article.date, dateModified: article.date,
         author: { "@type": "Person", "@id": `${SITE_URL}/#person`, name: "Ekansh Kinger", jobTitle: "Real Estate Investment Advisor", url: `${SITE_URL}/` },
         mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}${path}` } }} />
     <Navbar />
