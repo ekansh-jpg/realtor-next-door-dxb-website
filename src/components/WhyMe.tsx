@@ -35,7 +35,7 @@ const WhyMe = () => {
       className="relative bg-cover bg-center md:bg-fixed py-14 md:py-28"
       style={{ backgroundImage: `url(${bgWhyme})` }}
     >
-      <div className="absolute inset-0" style={{ backgroundColor: 'rgba(10, 10, 10, 0.82)' }} />
+      <div className="absolute inset-0" style={{ backgroundColor: 'rgba(11, 11, 12, 0.82)' }} />
       <div className="relative z-10 container mx-auto px-5 md:px-6">
         <motion.p
           initial={{ opacity: 0, letterSpacing: "0.1em" }}
@@ -43,7 +43,7 @@ const WhyMe = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
           className="mb-2 text-center font-sans text-xs md:text-sm uppercase"
-          style={{ color: '#C9A96E' }}
+          style={{ color: '#C6B396' }}
         >
           Why Me
         </motion.p>
@@ -84,7 +84,7 @@ const WhyMe = () => {
                 viewport={{ once: true }}
                 transition={{ delay: 0.3 + i * 0.1, type: "spring", stiffness: 200 }}
                 className="mb-3 md:mb-4 inline-block font-serif text-2xl md:text-3xl font-bold"
-                style={{ color: '#C9A96E' }}
+                style={{ color: '#C6B396' }}
               >
                 {item.num}
               </motion.span>

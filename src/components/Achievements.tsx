@@ -36,7 +36,7 @@ const Achievements = () => {
       className="relative bg-cover bg-center md:bg-fixed"
       style={{ backgroundImage: `url(${bgAchievements})` }}
     >
-      <div className="absolute inset-0" style={{ backgroundColor: 'rgba(10, 10, 10, 0.8)' }} />
+      <div className="absolute inset-0" style={{ backgroundColor: 'rgba(11, 11, 12, 0.8)' }} />
 
       <div className="relative z-10 py-14 md:py-28">
         <div className="container mx-auto px-5 md:px-6">
@@ -71,12 +71,12 @@ const Achievements = () => {
                 className="group rounded-xl p-5 md:p-8 text-center transition-all duration-300 border-t-2"
                 style={{
                   backgroundColor: 'rgba(17, 17, 17, 0.9)',
-                  borderTopColor: '#C9A96E',
+                  borderTopColor: '#A98B5F',
                 }}
               >
-                <item.icon className="mx-auto mb-3 md:mb-4 h-8 w-8 md:h-12 md:w-12" style={{ color: '#C9A96E' }} />
+                <item.icon className="mx-auto mb-3 md:mb-4 h-8 w-8 md:h-12 md:w-12" style={{ color: '#C6B396' }} />
                 <h3 className="font-serif text-base md:text-xl font-bold uppercase tracking-wider text-white">{item.title}</h3>
-                <p className="mt-1 font-sans text-[10px] md:text-sm font-semibold" style={{ color: '#C9A96E' }}>{item.subtitle}</p>
+                <p className="mt-1 font-sans text-[10px] md:text-sm font-semibold" style={{ color: '#C6B396' }}>{item.subtitle}</p>
                 <p className="mt-2 md:mt-3 font-sans text-xs md:text-sm leading-relaxed text-white/60 hidden sm:block">{item.description}</p>
               </motion.div>
             ))}

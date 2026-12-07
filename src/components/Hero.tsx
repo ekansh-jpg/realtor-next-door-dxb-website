@@ -5,7 +5,7 @@ import uploadedHomeImage from "@/assets/uploaded-home-ekansh-bw.webp";
 
 const Hero = () => {
   return (
-    <section className="relative flex min-h-[100svh] items-center justify-center overflow-hidden bg-[#0A0A0A]">
+    <section className="relative flex min-h-[100svh] items-center justify-center overflow-hidden bg-[#0B0B0C]">
       {/* Mobile: black & white background video */}
       <video
         className="absolute inset-0 h-full w-full object-cover object-center md:hidden"
@@ -39,14 +39,14 @@ const Hero = () => {
         className="absolute inset-0"
         style={{
           background:
-            "linear-gradient(180deg, rgba(10,10,10,0.65) 0%, rgba(10,10,10,0.45) 40%, rgba(10,10,10,0.85) 100%)",
+            "linear-gradient(180deg, rgba(11, 11, 12,0.65) 0%, rgba(11, 11, 12,0.45) 40%, rgba(11, 11, 12,0.85) 100%)",
         }}
       />
       <div
         className="absolute inset-0"
         style={{
           background:
-            "radial-gradient(ellipse at center, transparent 25%, rgba(10,10,10,0.6) 100%)",
+            "radial-gradient(ellipse at center, transparent 25%, rgba(11, 11, 12,0.6) 100%)",
         }}
       />
 
@@ -55,7 +55,7 @@ const Hero = () => {
         className="absolute inset-0 opacity-40 pointer-events-none"
         style={{
           background:
-            "radial-gradient(circle at 50% 55%, rgba(201,169,110,0.18), transparent 65%)",
+            "radial-gradient(circle at 50% 55%, rgba(169,139,95,0.18), transparent 65%)",
         }}
         animate={{ scale: [1, 1.1, 1] }}
         transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
@@ -100,7 +100,7 @@ const Hero = () => {
             animate={{ width: "80px" }}
             transition={{ duration: 0.8, delay: 1 }}
             className="h-[2px] mx-auto mt-4 md:mt-6 mb-3 md:mb-4"
-            style={{ backgroundColor: "#C9A96E", boxShadow: "0 0 12px rgba(201,169,110,0.6)" }}
+            style={{ backgroundColor: "#A98B5F", boxShadow: "0 0 12px rgba(169,139,95,0.6)" }}
           />
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -130,7 +130,7 @@ const Hero = () => {
               type="button"
               onClick={() => openLeadForm({ formName: "hero_consultation", title: "Book a Free Consultation", subtitle: "Tell me your goals and I'll call you back personally." })}
               className="w-full sm:w-auto rounded-full px-7 py-3.5 font-sans text-xs font-semibold uppercase tracking-widest transition hover:opacity-90"
-              style={{ backgroundColor: "#C9A96E", color: "#0A0A0A", boxShadow: "0 8px 30px -8px rgba(201,169,110,0.6)" }}
+              style={{ backgroundColor: "#A98B5F", color: "#0B0B0C", boxShadow: "0 8px 30px -8px rgba(169,139,95,0.6)" }}
             >
               Book a Free Consultation
             </button>

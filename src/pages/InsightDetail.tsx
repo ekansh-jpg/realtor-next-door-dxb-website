@@ -36,8 +36,8 @@ export default function InsightDetail() {
         <h2 className="mb-4 font-serif text-2xl font-semibold">{section.heading}</h2>
         <div className="space-y-4">{articleParagraphs(section.text).map((para, i) => <p key={i} className="text-base leading-relaxed text-muted-foreground">
           {para.map((seg, j) => !seg.href ? seg.text
-            : seg.href.startsWith("/") ? <Link key={j} to={seg.href} className="text-[#C9A96E] underline underline-offset-2 hover:text-white">{seg.text}</Link>
-            : <a key={j} href={seg.href} target="_blank" rel="noopener noreferrer" className="text-[#C9A96E] underline underline-offset-2 hover:text-white">{seg.text}</a>)}
+            : seg.href.startsWith("/") ? <Link key={j} to={seg.href} className="text-[#C6B396] underline underline-offset-2 hover:text-white">{seg.text}</Link>
+            : <a key={j} href={seg.href} target="_blank" rel="noopener noreferrer" className="text-[#C6B396] underline underline-offset-2 hover:text-white">{seg.text}</a>)}
         </p>)}</div>
       </section>)}</div>
       <p className="mt-8 border-t border-border pt-5 text-xs leading-relaxed text-muted-foreground">General guidance, not financial, legal or tax advice. Verify current fees with DLD. Prices and availability can change; returns are not guaranteed.</p>

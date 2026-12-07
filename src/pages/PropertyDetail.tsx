@@ -16,11 +16,11 @@ const PropertyDetail = () => {
 
   if (!property) {
     return (
-      <div className="min-h-screen" style={{ backgroundColor: "#0A0A0A" }}>
+      <div className="min-h-screen" style={{ backgroundColor: "#0B0B0C" }}>
         <Navbar />
         <div className="container mx-auto px-6 pt-32 pb-20 text-center">
           <h1 className="font-serif text-3xl text-white mb-4">Property not found</h1>
-          <Link to="/properties" className="font-sans text-sm underline" style={{ color: "#C9A96E" }}>
+          <Link to="/properties" className="font-sans text-sm underline" style={{ color: "#C6B396" }}>
             Back to properties
           </Link>
         </div>
@@ -42,7 +42,7 @@ const PropertyDetail = () => {
   ];
 
   return (
-    <div className="min-h-screen" style={{ backgroundColor: "#0A0A0A" }}>
+    <div className="min-h-screen" style={{ backgroundColor: "#0B0B0C" }}>
       <Seo
         title={propertyMetadata(property).title}
         description={propertyMetadata(property).description}
@@ -76,13 +76,13 @@ const PropertyDetail = () => {
           />
           <div
             className="absolute inset-0"
-            style={{ background: "linear-gradient(180deg, rgba(10,10,10,0.4) 0%, rgba(10,10,10,0.2) 40%, rgba(10,10,10,0.95) 100%)" }}
+            style={{ background: "linear-gradient(180deg, rgba(11, 11, 12,0.4) 0%, rgba(11, 11, 12,0.2) 40%, rgba(11, 11, 12,0.95) 100%)" }}
           />
           <div className="absolute top-20 md:top-24 left-5 md:left-8 z-10">
             <Link
               to="/properties"
               className="inline-flex items-center gap-2 rounded-full px-4 py-2 font-sans text-[11px] md:text-xs uppercase tracking-wider backdrop-blur-md border transition-all hover:bg-white/10"
-              style={{ backgroundColor: "rgba(10,10,10,0.5)", borderColor: "rgba(201,169,110,0.4)", color: "#C9A96E" }}
+              style={{ backgroundColor: "rgba(11, 11, 12,0.5)", borderColor: "rgba(169,139,95,0.4)", color: "#C6B396" }}
             >
               <ArrowLeft className="h-3.5 w-3.5" /> All Properties
             </Link>
@@ -94,7 +94,7 @@ const PropertyDetail = () => {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 className="inline-block px-3 py-1 rounded-full font-sans text-[10px] uppercase tracking-wider mb-3 border"
-                style={{ borderColor: "rgba(201,169,110,0.4)", color: "#C9A96E", backgroundColor: "rgba(10,10,10,0.5)" }}
+                style={{ borderColor: "rgba(169,139,95,0.4)", color: "#C6B396", backgroundColor: "rgba(11, 11, 12,0.5)" }}
               >
                 {property.developer} · {property.status}
               </motion.span>
@@ -112,7 +112,7 @@ const PropertyDetail = () => {
                 transition={{ delay: 0.2 }}
                 className="mt-2 font-sans text-sm md:text-lg italic text-white/70 flex items-center gap-2"
               >
-                <MapPin className="h-4 w-4" style={{ color: "#C9A96E" }} /> {property.location}
+                <MapPin className="h-4 w-4" style={{ color: "#C6B396" }} /> {property.location}
               </motion.p>
             </div>
           </div>
@@ -126,7 +126,7 @@ const PropertyDetail = () => {
                 key={i}
                 onClick={() => setActiveImage(i)}
                 className="relative aspect-[4/3] rounded-lg overflow-hidden border-2 transition-all"
-                style={{ borderColor: activeImage === i ? "#C9A96E" : "rgba(255,255,255,0.1)" }}
+                style={{ borderColor: activeImage === i ? "#A98B5F" : "rgba(255,255,255,0.1)" }}
               >
                 <img src={img} alt={`${property.name} ${i + 1}`} className="w-full h-full object-cover" loading="lazy" decoding="async" />
               </button>
@@ -153,7 +153,7 @@ const PropertyDetail = () => {
                   className="rounded-xl border border-white/10 p-3 md:p-4"
                   style={{ backgroundColor: "rgba(17,17,17,0.85)" }}
                 >
-                  <f.icon className="h-4 w-4 mb-2" style={{ color: "#C9A96E" }} />
+                  <f.icon className="h-4 w-4 mb-2" style={{ color: "#C6B396" }} />
                   <p className="font-sans text-[9px] md:text-[10px] uppercase tracking-wider text-white/40">{f.label}</p>
                   <p className="font-sans text-xs md:text-sm text-white mt-1">{f.value}</p>
                 </div>
@@ -166,7 +166,7 @@ const PropertyDetail = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <p className="font-sans text-xs md:text-sm uppercase tracking-[0.25em] mb-3" style={{ color: "#C9A96E" }}>
+              <p className="font-sans text-xs md:text-sm uppercase tracking-[0.25em] mb-3" style={{ color: "#C6B396" }}>
                 Overview
               </p>
               <h2 className="font-serif text-2xl md:text-3xl font-bold text-white mb-4">{property.tagline}</h2>
@@ -179,13 +179,13 @@ const PropertyDetail = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <p className="font-sans text-xs md:text-sm uppercase tracking-[0.25em] mb-3" style={{ color: "#C9A96E" }}>
+              <p className="font-sans text-xs md:text-sm uppercase tracking-[0.25em] mb-3" style={{ color: "#C6B396" }}>
                 Highlights
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {property.highlights.map((h) => (
                   <div key={h} className="flex items-start gap-3 rounded-lg p-4 border border-white/10" style={{ backgroundColor: "rgba(17,17,17,0.6)" }}>
-                    <Check className="h-4 w-4 mt-0.5 flex-shrink-0" style={{ color: "#C9A96E" }} />
+                    <Check className="h-4 w-4 mt-0.5 flex-shrink-0" style={{ color: "#C6B396" }} />
                     <p className="font-sans text-xs md:text-sm text-white/80">{h}</p>
                   </div>
                 ))}
@@ -198,7 +198,7 @@ const PropertyDetail = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <p className="font-sans text-xs md:text-sm uppercase tracking-[0.25em] mb-3" style={{ color: "#C9A96E" }}>
+              <p className="font-sans text-xs md:text-sm uppercase tracking-[0.25em] mb-3" style={{ color: "#C6B396" }}>
                 Amenities
               </p>
               <div className="flex flex-wrap gap-2">
@@ -206,7 +206,7 @@ const PropertyDetail = () => {
                   <span
                     key={a}
                     className="px-4 py-2 rounded-full font-sans text-xs border"
-                    style={{ borderColor: "rgba(201,169,110,0.25)", color: "rgba(255,255,255,0.8)", backgroundColor: "rgba(17,17,17,0.6)" }}
+                    style={{ borderColor: "rgba(169,139,95,0.25)", color: "rgba(255,255,255,0.8)", backgroundColor: "rgba(17,17,17,0.6)" }}
                   >
                     {a}
                   </span>
@@ -224,7 +224,7 @@ const PropertyDetail = () => {
             style={{ backgroundColor: "rgba(17,17,17,0.95)" }}
           >
             <p className="font-sans text-[10px] uppercase tracking-[0.25em] text-white/40">Starting from</p>
-            <p className="font-serif text-3xl md:text-4xl font-bold mt-1" style={{ color: "#C9A96E" }}>
+            <p className="font-serif text-3xl md:text-4xl font-bold mt-1" style={{ color: "#C6B396" }}>
               {property.priceFrom}
             </p>
             <p className="font-sans text-[11px] text-white/50 mt-1">{property.type}</p>
@@ -250,7 +250,7 @@ const PropertyDetail = () => {
               type="button"
               onClick={() => openLeadForm({ formName: "brochure", property: property.name, variant: "short", title: "Get Brochure & Payment Plan", subtitle: "I'll send the brochure and latest payment plan to your WhatsApp and email." })}
               className="mb-3 w-full flex items-center justify-center gap-2 rounded-full px-5 py-3 font-sans text-xs md:text-sm font-semibold uppercase tracking-wider border transition-all hover:bg-white/5"
-              style={{ borderColor: "#C9A96E", color: "#C9A96E" }}
+              style={{ borderColor: "#A98B5F", color: "#C6B396" }}
             >
               Get Brochure &amp; Payment Plan
             </button>
@@ -259,7 +259,7 @@ const PropertyDetail = () => {
               target="_blank"
               rel="noopener noreferrer"
               className="w-full flex items-center justify-center gap-2 rounded-full px-5 py-3 font-sans text-xs md:text-sm font-semibold uppercase tracking-wider transition-all hover:opacity-90"
-              style={{ backgroundColor: "#C9A96E", color: "#0A0A0A" }}
+              style={{ backgroundColor: "#A98B5F", color: "#0B0B0C" }}
             >
               <MessageCircle className="h-4 w-4" /> Enquire on WhatsApp
             </a>
@@ -268,7 +268,7 @@ const PropertyDetail = () => {
               target="_blank"
               rel="noopener noreferrer"
               className="mt-3 w-full flex items-center justify-center gap-2 rounded-full px-5 py-3 font-sans text-[11px] md:text-xs uppercase tracking-wider border transition-all hover:bg-white/5"
-              style={{ borderColor: "rgba(201,169,110,0.35)", color: "#C9A96E" }}
+              style={{ borderColor: "rgba(169,139,95,0.35)", color: "#C6B396" }}
             >
               Developer Site <ExternalLink className="h-3.5 w-3.5" />
             </a>

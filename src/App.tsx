@@ -29,7 +29,7 @@ const AnimatedRoutes = () => {
 
   return (
     <AnimatePresence mode="wait">
-      <Suspense fallback={<div className="min-h-screen" style={{ backgroundColor: "#0A0A0A" }} />}>
+      <Suspense fallback={<div className="min-h-screen" style={{ backgroundColor: "#0B0B0C" }} />}>
       <Routes location={location} key={location.pathname}>
         <Route path="/" element={<PageTransition><Index /></PageTransition>} />
         <Route path="/properties" element={<PageTransition><Properties /></PageTransition>} />

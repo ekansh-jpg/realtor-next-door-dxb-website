@@ -41,7 +41,7 @@ const Navbar = () => {
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled ? "shadow-md backdrop-blur-md" : "bg-transparent"
       }`}
-      style={scrolled ? { backgroundColor: "rgba(10, 10, 10, 0.9)" } : {}}
+      style={scrolled ? { backgroundColor: "rgba(11, 11, 12, 0.9)" } : {}}
     >
       <div className="container mx-auto flex items-center justify-between py-4 md:py-5 px-5 md:px-6">
         <Link to="/" className="flex items-center gap-2">
@@ -59,14 +59,14 @@ const Navbar = () => {
               to={link.to}
               className="relative px-4 py-2 font-sans text-sm font-medium transition-all duration-300 hover:text-white"
               style={{
-                color: location.pathname === link.to ? "#C9A96E" : "rgba(255,255,255,0.6)",
+                color: location.pathname === link.to ? "#A98B5F" : "rgba(255,255,255,0.6)",
               }}
             >
               {link.label}
               {location.pathname === link.to && (
                 <span
                   className="absolute bottom-0 left-1/2 -translate-x-1/2 w-5 h-[2px] rounded-full"
-                  style={{ backgroundColor: "#C9A96E" }}
+                  style={{ backgroundColor: "#A98B5F" }}
                 />
               )}
             </Link>
@@ -87,7 +87,7 @@ const Navbar = () => {
       {mobileOpen && (
         <div
           className="md:hidden fixed inset-0 top-[56px] animate-fade-in overflow-y-auto"
-          style={{ backgroundColor: "rgba(10, 10, 10, 0.98)" }}
+          style={{ backgroundColor: "rgba(11, 11, 12, 0.98)" }}
         >
           <div className="flex flex-col items-center justify-center min-h-[60vh] gap-2 py-8">
             {navLinks.map((link) => (
@@ -96,7 +96,7 @@ const Navbar = () => {
                 to={link.to}
                 className="block px-6 py-4 font-sans text-lg uppercase tracking-widest transition-all hover:bg-white/5 text-center"
                 style={{
-                  color: location.pathname === link.to ? "#C9A96E" : "rgba(255,255,255,0.8)",
+                  color: location.pathname === link.to ? "#A98B5F" : "rgba(255,255,255,0.8)",
                 }}
               >
                 {link.label}

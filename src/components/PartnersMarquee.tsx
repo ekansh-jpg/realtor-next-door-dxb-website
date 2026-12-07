@@ -17,7 +17,7 @@ const logos = [
 
 const PartnersMarquee = () => {
   return (
-    <section style={{ backgroundColor: "#0A0A0A" }} className="py-10 md:py-16 overflow-hidden">
+    <section style={{ backgroundColor: "#0B0B0C" }} className="py-10 md:py-16 overflow-hidden">
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -25,15 +25,15 @@ const PartnersMarquee = () => {
         transition={{ duration: 0.6 }}
         className="container mx-auto px-5 md:px-6 mb-6 md:mb-8"
       >
-        <p className="text-center font-sans text-[10px] md:text-xs uppercase tracking-[0.3em]" style={{ color: "#C9A96E" }}>
+        <p className="text-center font-sans text-[10px] md:text-xs uppercase tracking-[0.3em]" style={{ color: "#C6B396" }}>
           Trusted Developer Partners
         </p>
-        <div className="mx-auto mt-3 h-[1px] w-12" style={{ backgroundColor: "#C9A96E" }} />
+        <div className="mx-auto mt-3 h-[1px] w-12" style={{ backgroundColor: "#A98B5F" }} />
       </motion.div>
 
       <div className="relative">
-        <div className="absolute left-0 top-0 bottom-0 w-12 md:w-24 z-10 pointer-events-none" style={{ background: "linear-gradient(to right, #0A0A0A, transparent)" }} />
-        <div className="absolute right-0 top-0 bottom-0 w-12 md:w-24 z-10 pointer-events-none" style={{ background: "linear-gradient(to left, #0A0A0A, transparent)" }} />
+        <div className="absolute left-0 top-0 bottom-0 w-12 md:w-24 z-10 pointer-events-none" style={{ background: "linear-gradient(to right, #0B0B0C, transparent)" }} />
+        <div className="absolute right-0 top-0 bottom-0 w-12 md:w-24 z-10 pointer-events-none" style={{ background: "linear-gradient(to left, #0B0B0C, transparent)" }} />
         <div className="flex w-max animate-marquee items-center whitespace-nowrap">
           {[...logos, ...logos].map((logo, i) => (
             <div key={i} className="mx-6 md:mx-12 flex h-14 w-[120px] flex-shrink-0 items-center justify-center md:h-20 md:w-[180px]">

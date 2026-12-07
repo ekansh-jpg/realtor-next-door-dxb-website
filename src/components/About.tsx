@@ -150,7 +150,7 @@ const About = () => {
 
 
   return (
-    <section className="relative py-14 md:py-28" style={{ backgroundColor: '#F5F5F5' }}>
+    <section className="relative py-14 md:py-28" style={{ backgroundColor: '#F6F2EA' }}>
       <div className="container mx-auto px-5 md:px-6">
         <div className="grid items-center gap-8 md:grid-cols-2 md:gap-16">
           {/* Left: Text */}
@@ -166,11 +166,11 @@ const About = () => {
               whileInView={{ opacity: 1, letterSpacing: "0.2em" }}
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
-              className="font-sans text-xs md:text-sm uppercase" style={{ color: '#C9A96E' }}
+              className="font-sans text-xs md:text-sm uppercase" style={{ color: '#69563B' }}
             >
               About Me
             </motion.p>
-            <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold uppercase tracking-wider" style={{ color: '#0A0A0A' }}>
+            <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-bold uppercase tracking-wider" style={{ color: '#0B0B0C' }}>
               Who Am I
             </h2>
             <motion.div
@@ -179,7 +179,7 @@ const About = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.3 }}
               className="h-[2px]"
-              style={{ backgroundColor: "#C9A96E" }}
+              style={{ backgroundColor: "#A98B5F" }}
             />
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -231,9 +231,9 @@ const About = () => {
                   onClick={handleUnmute}
                   aria-label="Unmute video"
                   className="absolute top-3 right-3 flex items-center gap-2 rounded-full bg-black/70 px-4 py-2 text-white text-xs font-sans uppercase tracking-wider backdrop-blur-sm hover:bg-black/90 transition"
-                  style={{ borderColor: '#C9A96E', borderWidth: 1 }}
+                  style={{ borderColor: '#A98B5F', borderWidth: 1 }}
                 >
-                  <Volume2 className="h-4 w-4" style={{ color: '#C9A96E' }} />
+                  <Volume2 className="h-4 w-4" style={{ color: '#C6B396' }} />
                   Tap for sound
                 </button>
               )}

@@ -7,7 +7,7 @@ const CTASection = () => {
       className="relative bg-cover bg-center md:bg-fixed"
       style={{ backgroundImage: `url(${bgCta})` }}
     >
-      <div className="absolute inset-0" style={{ backgroundColor: 'rgba(10, 10, 10, 0.75)' }} />
+      <div className="absolute inset-0" style={{ backgroundColor: 'rgba(11, 11, 12, 0.75)' }} />
 
       <div className="relative z-10 py-16 md:py-32">
         <div className="container mx-auto px-5 md:px-6 text-center">
@@ -43,7 +43,7 @@ const CTASection = () => {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.97 }}
               className="inline-block rounded-full px-8 md:px-10 py-3.5 md:py-4 font-sans text-xs md:text-sm font-semibold uppercase tracking-widest text-white transition-all duration-300"
-              style={{ backgroundColor: '#C9A96E' }}
+              style={{ backgroundColor: '#A98B5F' }}
             >
               Call Now — +971 54 459 0555
             </motion.a>

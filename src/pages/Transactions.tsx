@@ -29,7 +29,7 @@ const liveSources = [
 
 const Transactions = () => {
   return (
-    <div className="min-h-screen" style={{ backgroundColor: "#0A0A0A" }}>
+    <div className="min-h-screen" style={{ backgroundColor: "#0B0B0C" }}>
       <Seo
         title={pageMetadata.transactions.title}
         description={pageMetadata.transactions.description}
@@ -43,14 +43,14 @@ const Transactions = () => {
         className="relative bg-cover bg-center md:bg-fixed pt-20 md:pt-24 pb-14 md:pb-20"
         style={{ backgroundImage: `url(${bgTransactions})`, minHeight: "35vh" }}
       >
-        <div className="absolute inset-0" style={{ backgroundColor: "rgba(10, 10, 10, 0.82)" }} />
+        <div className="absolute inset-0" style={{ backgroundColor: "rgba(11, 11, 12, 0.82)" }} />
         <div className="relative z-10 container mx-auto px-5 md:px-6 flex flex-col items-center justify-center text-center" style={{ minHeight: "25vh" }}>
           <motion.span
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5 }}
             className="inline-block px-4 md:px-5 py-2 rounded-full font-sans text-[10px] md:text-xs tracking-[0.25em] uppercase border mb-4 md:mb-6"
-            style={{ borderColor: "rgba(201,169,110,0.4)", color: "#C9A96E" }}
+            style={{ borderColor: "rgba(169,139,95,0.4)", color: "#C6B396" }}
           >
             Market Overview
           </motion.span>
@@ -60,7 +60,7 @@ const Transactions = () => {
             transition={{ duration: 0.8, delay: 0.1 }}
             className="font-serif text-2xl sm:text-3xl md:text-5xl font-bold uppercase tracking-wider text-white mb-3 md:mb-4"
           >
-            Real Estate <span style={{ color: "#C9A96E" }}>Transactions</span>
+            Real Estate <span style={{ color: "#C6B396" }}>Transactions</span>
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -86,8 +86,8 @@ const Transactions = () => {
               className="rounded-xl border border-white/10 p-5 md:p-8 text-center backdrop-blur-sm hover:border-white/25 transition-all duration-300"
               style={{ backgroundColor: "rgba(17, 17, 17, 0.85)" }}
             >
-              <div className="w-10 h-10 md:w-12 md:h-12 rounded-lg flex items-center justify-center mx-auto mb-3 md:mb-4" style={{ backgroundColor: "rgba(201,169,110,0.1)" }}>
-                <card.icon className="h-4 w-4 md:h-5 md:w-5" style={{ color: "#C9A96E" }} />
+              <div className="w-10 h-10 md:w-12 md:h-12 rounded-lg flex items-center justify-center mx-auto mb-3 md:mb-4" style={{ backgroundColor: "rgba(169,139,95,0.1)" }}>
+                <card.icon className="h-4 w-4 md:h-5 md:w-5" style={{ color: "#C6B396" }} />
               </div>
               <p className="font-serif text-xl md:text-3xl font-bold text-white mb-1">{card.value}</p>
               <p className="font-sans text-[10px] md:text-xs uppercase tracking-wider text-white/40">{card.label}</p>
@@ -117,10 +117,10 @@ const Transactions = () => {
                 <YAxis tick={{ fontSize: 10, fill: "rgba(255,255,255,0.4)" }} axisLine={false} tickLine={false} tickFormatter={(v) => `${v}B`} width={40} />
                 <Tooltip
                   cursor={{ fill: "rgba(255,255,255,0.04)" }}
-                  contentStyle={{ backgroundColor: "#111111", border: "1px solid rgba(201,169,110,0.2)", borderRadius: "8px", fontSize: "11px", color: "#fff" }}
+                  contentStyle={{ backgroundColor: "#111111", border: "1px solid rgba(169,139,95,0.2)", borderRadius: "8px", fontSize: "11px", color: "#fff" }}
                   formatter={(value: number, _n, item) => [`AED ${value}B · ${(item.payload as { deals: number }).deals.toLocaleString()} deals`, "Sales"]}
                 />
-                <Bar dataKey="value" fill="#C9A96E" radius={[6, 6, 0, 0]} maxBarSize={120} />
+                <Bar dataKey="value" fill="#A98B5F" radius={[6, 6, 0, 0]} maxBarSize={120} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -138,11 +138,11 @@ const Transactions = () => {
               href={src.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="group rounded-xl border border-white/10 p-5 md:p-6 hover:border-[#C9A96E] transition-colors"
+              className="group rounded-xl border border-white/10 p-5 md:p-6 hover:border-[#A98B5F] transition-colors"
               style={{ backgroundColor: "rgba(17, 17, 17, 0.85)" }}
             >
               <p className="flex items-center gap-2 font-serif text-base font-bold text-white">
-                {src.name} <ExternalLink className="h-3.5 w-3.5 text-white/40 group-hover:text-[#C9A96E]" />
+                {src.name} <ExternalLink className="h-3.5 w-3.5 text-white/40 group-hover:text-[#C6B396]" />
               </p>
               <p className="mt-1 font-sans text-xs text-white/50">{src.desc}</p>
             </a>
@@ -153,7 +153,7 @@ const Transactions = () => {
             type="button"
             onClick={() => openLeadForm({ formName: "transactions_request", title: "Recent transactions in an area", subtitle: "Tell me the building or community and I'll send you recent sale prices.", variant: "short" })}
             className="rounded-full px-8 py-3 font-sans text-xs md:text-sm font-semibold uppercase tracking-wider text-black hover:opacity-90"
-            style={{ backgroundColor: "#C9A96E" }}
+            style={{ backgroundColor: "#A98B5F" }}
           >
             Ask me for recent sales in an area
           </button>
@@ -168,7 +168,7 @@ const Transactions = () => {
         className="relative bg-cover bg-center md:bg-fixed"
         style={{ backgroundImage: `url(${bgTransactions})` }}
       >
-        <div className="absolute inset-0" style={{ backgroundColor: "rgba(10, 10, 10, 0.75)" }} />
+        <div className="absolute inset-0" style={{ backgroundColor: "rgba(11, 11, 12, 0.75)" }} />
         <div className="relative z-10 py-14 md:py-28">
           <div className="container mx-auto px-5 md:px-6 text-center">
             <motion.h2
@@ -203,7 +203,7 @@ const Transactions = () => {
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.97 }}
                 className="inline-flex items-center gap-2 md:gap-3 rounded-full px-6 md:px-10 py-3 md:py-4 font-sans text-xs md:text-sm font-semibold uppercase tracking-wider md:tracking-widest text-white transition-all duration-300"
-                style={{ backgroundColor: "#C9A96E" }}
+                style={{ backgroundColor: "#A98B5F" }}
               >
                 Check Real-Time Data <ExternalLink className="h-3.5 w-3.5 md:h-4 md:w-4" />
               </motion.a>

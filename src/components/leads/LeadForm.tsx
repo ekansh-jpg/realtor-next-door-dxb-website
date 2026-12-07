@@ -13,7 +13,7 @@ type Props = {
 };
 
 const inputCls =
-  "w-full rounded-lg bg-black/50 border border-white/10 px-4 py-3 font-sans text-sm text-white placeholder:text-white/40 focus:border-[#C9A96E]/60 focus:outline-none transition disabled:opacity-60";
+  "w-full rounded-lg bg-black/50 border border-white/10 px-4 py-3 font-sans text-sm text-white placeholder:text-white/40 focus:border-[#A98B5F]/60 focus:outline-none transition disabled:opacity-60";
 const labelCls = "block text-[10px] md:text-[11px] uppercase tracking-widest text-white/50 mb-1.5";
 
 const empty = { name: "", phone: "", email: "", budget: "", interest: "", timeline: "", country: "", message: "" };
@@ -54,17 +54,17 @@ const LeadForm = ({ formName, variant = "full", property, withMessage, submitLab
   if (done) {
     return (
       <div className="text-center py-4">
-        <div className="w-16 h-16 rounded-full mx-auto mb-4 flex items-center justify-center" style={{ backgroundColor: "rgba(201,169,110,0.15)" }}>
-          <CheckCircle2 className="h-8 w-8" style={{ color: "#C9A96E" }} />
+        <div className="w-16 h-16 rounded-full mx-auto mb-4 flex items-center justify-center" style={{ backgroundColor: "rgba(169,139,95,0.15)" }}>
+          <CheckCircle2 className="h-8 w-8" style={{ color: "#C6B396" }} />
         </div>
         <h4 className="font-serif text-2xl font-bold uppercase tracking-wider text-white mb-2">
           Thank You{form.name ? `, ${form.name.trim().split(" ")[0]}` : ""}
         </h4>
-        <div className="h-[2px] w-10 mx-auto my-3" style={{ backgroundColor: "#C9A96E" }} />
+        <div className="h-[2px] w-10 mx-auto my-3" style={{ backgroundColor: "#A98B5F" }} />
         <p className="font-sans text-sm text-white/70 mb-6">Your details have been received. I'll be in touch personally.</p>
         <a href={waHref} target="_blank" rel="noopener noreferrer"
           className="inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-sans text-xs font-semibold uppercase tracking-widest transition hover:opacity-90"
-          style={{ backgroundColor: "#C9A96E", color: "#0A0A0A" }}>
+          style={{ backgroundColor: "#A98B5F", color: "#0B0B0C" }}>
           <MessageCircle className="h-4 w-4" /> Chat on WhatsApp now
         </a>
         {onDone && (
@@ -108,16 +108,16 @@ const LeadForm = ({ formName, variant = "full", property, withMessage, submitLab
         )}
       </div>
       <label className="flex items-start gap-2.5 cursor-pointer pt-1">
-        <input type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} className="mt-0.5 h-4 w-4 accent-[#C9A96E]" disabled={sending} />
+        <input type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} className="mt-0.5 h-4 w-4 accent-[#A98B5F]" disabled={sending} />
         <span className="font-sans text-[11px] leading-relaxed text-white/60">
           I agree to be contacted by Ekansh Kinger about properties. See{" "}
-          <Link to="/privacy" className="underline" style={{ color: "#C9A96E" }} target="_blank">Privacy Policy</Link>.
+          <Link to="/privacy" className="underline" style={{ color: "#C6B396" }} target="_blank">Privacy Policy</Link>.
         </span>
       </label>
       {error && <p role="alert" className="font-sans text-xs text-red-400">{error}</p>}
       <button type="submit" disabled={sending}
         className="w-full flex items-center justify-center gap-2 rounded-full px-6 py-3.5 font-sans text-xs font-semibold uppercase tracking-widest transition hover:opacity-90 disabled:opacity-70"
-        style={{ backgroundColor: "#C9A96E", color: "#0A0A0A" }}>
+        style={{ backgroundColor: "#A98B5F", color: "#0B0B0C" }}>
         {sending ? <><Loader2 className="h-4 w-4 animate-spin" /> Sending…</> : <><Send className="h-4 w-4" /> {submitLabel}</>}
       </button>
     </form>

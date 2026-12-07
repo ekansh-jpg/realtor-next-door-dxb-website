@@ -86,7 +86,7 @@ const Contact = () => {
   };
 
   return (
-    <div className="min-h-screen" style={{ backgroundColor: "#0A0A0A" }}>
+    <div className="min-h-screen" style={{ backgroundColor: "#0B0B0C" }}>
       <Seo
         title={pageMetadata.contact.title}
         description={pageMetadata.contact.description}
@@ -100,10 +100,10 @@ const Contact = () => {
         className="relative bg-cover bg-center md:bg-fixed pt-20 md:pt-24 pb-14 md:pb-20"
         style={{ backgroundImage: `url(${bgContact})`, minHeight: "30vh" }}
       >
-        <div className="absolute inset-0" style={{ backgroundColor: "rgba(10,10,10,0.82)" }} />
+        <div className="absolute inset-0" style={{ backgroundColor: "rgba(11, 11, 12,0.82)" }} />
         <div className="relative z-10 container mx-auto px-5 md:px-6 flex flex-col items-center justify-center text-center" style={{ minHeight: "20vh" }}>
           <motion.p initial={{ opacity: 0, letterSpacing: "0.1em" }} animate={{ opacity: 1, letterSpacing: "0.3em" }} transition={{ duration: 0.8 }}
-            className="font-sans text-[10px] md:text-xs uppercase mb-3 md:mb-4" style={{ color: "#C9A96E" }}>Get In Touch</motion.p>
+            className="font-sans text-[10px] md:text-xs uppercase mb-3 md:mb-4" style={{ color: "#C6B396" }}>Get In Touch</motion.p>
           <motion.h1 initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.1 }}
             className="font-serif text-2xl sm:text-3xl md:text-5xl font-bold uppercase tracking-wider text-white mb-3 md:mb-4">
             Let's Find Your Perfect Property
@@ -116,8 +116,8 @@ const Contact = () => {
         <motion.div initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.5, delay: 0.3 }}
           className="flex items-center justify-center gap-2 md:gap-3 rounded-full border border-white/10 px-5 md:px-8 py-3 md:py-4 max-w-md mx-auto backdrop-blur-sm"
           style={{ backgroundColor: "rgba(17,17,17,0.85)" }}>
-          <Clock className="h-4 w-4 md:h-5 md:w-5 flex-shrink-0" style={{ color: "#C9A96E" }} />
-          <p className="font-sans text-xs md:text-sm text-white">Average Response: <span style={{ color: "#C9A96E" }} className="font-semibold">Within 2 Hours</span></p>
+          <Clock className="h-4 w-4 md:h-5 md:w-5 flex-shrink-0" style={{ color: "#C6B396" }} />
+          <p className="font-sans text-xs md:text-sm text-white">Average Response: <span style={{ color: "#C6B396" }} className="font-semibold">Within 2 Hours</span></p>
         </motion.div>
       </div>
 
@@ -133,15 +133,15 @@ const Contact = () => {
 
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.4 }} className="lg:col-span-2 space-y-3 md:space-y-4">
             {[
-              { label: "Call Me", value: "+971 54 459 0555", href: "tel:+971544590555", iconEl: <Phone className="h-4 w-4 md:h-5 md:w-5" style={{ color: "#C9A96E" }} /> },
+              { label: "Call Me", value: "+971 54 459 0555", href: "tel:+971544590555", iconEl: <Phone className="h-4 w-4 md:h-5 md:w-5" style={{ color: "#C6B396" }} /> },
               { label: "WhatsApp", value: "+971 54 459 0555", href: "https://wa.me/971544590555", iconEl: <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" className="h-5 w-5 md:h-6 md:w-6" /> },
-              { label: "Instagram", value: "@realtor_nextdoordxb", href: "https://www.instagram.com/realtor_nextdoordxb", iconEl: <Instagram className="h-4 w-4 md:h-5 md:w-5" style={{ color: "#C9A96E" }} /> },
-              { label: "Location", value: "Dubai, UAE", href: "#", iconEl: <MapPin className="h-4 w-4 md:h-5 md:w-5" style={{ color: "#C9A96E" }} /> },
+              { label: "Instagram", value: "@realtor_nextdoordxb", href: "https://www.instagram.com/realtor_nextdoordxb", iconEl: <Instagram className="h-4 w-4 md:h-5 md:w-5" style={{ color: "#C6B396" }} /> },
+              { label: "Location", value: "Dubai, UAE", href: "#", iconEl: <MapPin className="h-4 w-4 md:h-5 md:w-5" style={{ color: "#C6B396" }} /> },
             ].map((item) => (
               <a key={item.label} href={item.href} target={item.href.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer"
                 className="flex items-center gap-4 md:gap-5 rounded-xl border border-white/10 p-4 md:p-6 transition-all hover:border-white/25 backdrop-blur-sm"
                 style={{ backgroundColor: "rgba(17,17,17,0.85)" }}>
-                <div className="w-10 h-10 md:w-12 md:h-12 rounded-lg flex items-center justify-center flex-shrink-0" style={{ backgroundColor: "rgba(201,169,110,0.1)" }}>{item.iconEl}</div>
+                <div className="w-10 h-10 md:w-12 md:h-12 rounded-lg flex items-center justify-center flex-shrink-0" style={{ backgroundColor: "rgba(169,139,95,0.1)" }}>{item.iconEl}</div>
                 <div>
                   <p className="font-sans text-[10px] md:text-xs uppercase tracking-wider text-white/40">{item.label}</p>
                   <p className="font-sans text-xs md:text-sm font-medium text-white">{item.value}</p>
@@ -162,11 +162,11 @@ const Contact = () => {
 
       {/* FAQ */}
       <section className="relative bg-cover bg-center md:bg-fixed" style={{ backgroundImage: `url(${bgServices})` }}>
-        <div className="absolute inset-0" style={{ backgroundColor: "rgba(10,10,10,0.88)" }} />
+        <div className="absolute inset-0" style={{ backgroundColor: "rgba(11, 11, 12,0.88)" }} />
         <div className="relative z-10 py-14 md:py-28">
           <div className="container mx-auto px-5 md:px-6">
             <motion.p initial={{ opacity: 0, letterSpacing: "0.1em" }} whileInView={{ opacity: 1, letterSpacing: "0.2em" }} viewport={{ once: true }}
-              className="mb-2 text-center font-sans text-xs md:text-sm uppercase" style={{ color: "#C9A96E" }}>Knowledge Base</motion.p>
+              className="mb-2 text-center font-sans text-xs md:text-sm uppercase" style={{ color: "#C6B396" }}>Knowledge Base</motion.p>
             <motion.h2 initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
               className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold uppercase tracking-[0.1em] md:tracking-[0.15em] text-white mb-8 md:mb-12 text-center">
               Common Questions
@@ -181,7 +181,7 @@ const Contact = () => {
                     className="w-full flex items-center justify-between p-4 md:p-5 text-left">
                     <span className="font-sans text-xs md:text-sm font-medium text-white pr-3 md:pr-4">{faq.q}</span>
                     <ChevronDown className="h-3.5 w-3.5 md:h-4 md:w-4 flex-shrink-0 transition-transform duration-200"
-                      style={{ color: "#C9A96E", transform: openFaq === i ? "rotate(180deg)" : "rotate(0deg)" }} />
+                      style={{ color: "#C6B396", transform: openFaq === i ? "rotate(180deg)" : "rotate(0deg)" }} />
                   </button>
                   {openFaq === i && (
                     <div className="px-4 md:px-5 pb-4 md:pb-5">

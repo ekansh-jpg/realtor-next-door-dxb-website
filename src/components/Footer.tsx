@@ -28,7 +28,7 @@ const Footer = () => {
             <div className="flex flex-col leading-tight mb-3 md:mb-4">
               <span className="font-serif text-xl md:text-2xl font-bold tracking-[0.15em] text-white">EKANSH</span>
               <span className="font-serif text-xl md:text-2xl font-bold tracking-[0.15em] text-white">KINGER</span>
-              <span className="mt-2 font-sans text-[11px] md:text-xs tracking-wide" style={{ color: "#C9A96E" }}>Real Estate Investment Advisor · RERA BRN 84711</span>
+              <span className="mt-2 font-sans text-[11px] md:text-xs tracking-wide" style={{ color: "#C6B396" }}>Real Estate Investment Advisor · RERA BRN 84711</span>
             </div>
             <p className="font-sans text-xs md:text-sm leading-relaxed text-white/50 max-w-xs">
               Research-driven property advice for investors buying in Dubai. Transparent guidance, no pressure.
@@ -42,7 +42,7 @@ const Footer = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
           >
-            <h4 className="font-sans text-xs uppercase tracking-[0.2em] mb-4 md:mb-6" style={{ color: "#C9A96E" }}>Quick Links</h4>
+            <h4 className="font-sans text-xs uppercase tracking-[0.2em] mb-4 md:mb-6" style={{ color: "#C6B396" }}>Quick Links</h4>
             <ul className="grid grid-cols-2 gap-2 md:grid-cols-1 md:space-y-3 md:gap-0">
               {footerLinks.map((link) => (
                 <li key={link.to}>
@@ -61,7 +61,7 @@ const Footer = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            <h4 className="font-sans text-xs uppercase tracking-[0.2em] mb-4 md:mb-6" style={{ color: "#C9A96E" }}>Get In Touch</h4>
+            <h4 className="font-sans text-xs uppercase tracking-[0.2em] mb-4 md:mb-6" style={{ color: "#C6B396" }}>Get In Touch</h4>
             <div className="space-y-2 md:space-y-3">
               <a href="tel:+971544590555" className="block font-sans text-xs md:text-sm text-white/50 hover:text-white transition-colors">
                 +971 54 459 0555
@@ -87,7 +87,7 @@ const Footer = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={s.label}
-                  whileHover={{ scale: 1.1, borderColor: "rgba(201,169,110,0.5)" }}
+                  whileHover={{ scale: 1.1, borderColor: "rgba(169,139,95,0.5)" }}
                   className="flex h-9 w-9 md:h-10 md:w-10 items-center justify-center rounded-full border border-white/15 text-white/60 transition-all hover:text-white"
                 >
                   {s.icon}

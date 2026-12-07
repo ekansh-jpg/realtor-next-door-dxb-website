@@ -17,19 +17,19 @@
     --popover: 0 0% 7%;
     --popover-foreground: 0 0% 100%;
 
-    /* Navy subscribe button ~#3D4F5F */
-    --primary: 210 21% 31%;
-    --primary-foreground: 0 0% 100%;
+    /* Bronze accent #A98B5F */
+    --primary: 36 31% 52%;
+    --primary-foreground: 240 4% 4%;
 
     /* White/light sections */
-    --secondary: 0 0% 96%;
+    --secondary: 40 41% 94%;
     --secondary-foreground: 0 0% 4%;
 
     /* Muted */
     --muted: 0 0% 40%;
     --muted-foreground: 0 0% 60%;
 
-    /* Dark accent #0A0A0A */
+    /* Dark accent #0B0B0C */
     --accent: 0 0% 4%;
     --accent-foreground: 0 0% 100%;
 
@@ -38,18 +38,18 @@
 
     --border: 0 0% 20%;
     --input: 0 0% 20%;
-    --ring: 210 21% 31%;
+    --ring: 36 31% 52%;
 
     --radius: 0.5rem;
 
     --sidebar-background: 0 0% 47%;
     --sidebar-foreground: 0 0% 100%;
-    --sidebar-primary: 210 21% 31%;
+    --sidebar-primary: 36 31% 52%;
     --sidebar-primary-foreground: 0 0% 100%;
     --sidebar-accent: 0 0% 40%;
     --sidebar-accent-foreground: 0 0% 100%;
     --sidebar-border: 0 0% 25%;
-    --sidebar-ring: 210 21% 31%;
+    --sidebar-ring: 36 31% 52%;
   }
 }
 
@@ -61,7 +61,7 @@
   body {
     @apply text-foreground;
     font-family: 'Inter', sans-serif;
-    background-color: hsl(0 0% 4%);
+    background-color: #0B0B0C;
   }
 
   h1, h2, h3, h4, h5, h6 {

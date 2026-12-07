@@ -20,7 +20,7 @@ const InstagramEmbed = ({ url, title, image, eager }: Props) => (
     rel="noopener noreferrer"
     aria-label={`Watch "${title}" on Instagram`}
     onClick={() => pushEvent("instagram_reel_click", { reel_title: title })}
-    className="group relative block aspect-[9/12] overflow-hidden rounded-xl bg-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A96E]"
+    className="group relative block aspect-[9/12] overflow-hidden rounded-xl bg-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A98B5F]"
   >
     {image ? (
       <img

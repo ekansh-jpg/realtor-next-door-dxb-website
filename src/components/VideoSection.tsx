@@ -20,7 +20,7 @@ const instagramPosts = [
 
 const VideoSection = () => {
   return (
-    <section style={{ backgroundColor: '#0A0A0A' }} className="py-14 md:py-28">
+    <section style={{ backgroundColor: '#0B0B0C' }} className="py-14 md:py-28">
       <div className="container mx-auto px-5 md:px-6">
         {/* Header (mobile-first, premium) */}
         <div className="mb-8 md:mb-12 text-center md:text-left md:hidden">
@@ -29,14 +29,14 @@ const VideoSection = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             className="font-sans text-[11px] tracking-[0.3em] uppercase mb-3"
-            style={{ color: '#C9A96E' }}
+            style={{ color: '#C6B396' }}
           >
             Social
           </motion.p>
           <h2 className="font-serif text-3xl font-bold uppercase tracking-wider text-white">
-            Watch <span style={{ color: '#C9A96E' }}>Ekansh</span>
+            Watch <span style={{ color: '#C6B396' }}>Ekansh</span>
           </h2>
-          <div className="h-[2px] w-14 mx-auto mt-4 mb-4" style={{ backgroundColor: '#C9A96E' }} />
+          <div className="h-[2px] w-14 mx-auto mt-4 mb-4" style={{ backgroundColor: '#A98B5F' }} />
           <p className="font-sans text-sm italic text-white/60 px-4">
             Dubai's most actionable real estate content
           </p>
@@ -62,7 +62,7 @@ const VideoSection = () => {
             </div>
             <div
               className="absolute inset-0 pointer-events-none md:hidden"
-              style={{ background: 'linear-gradient(180deg, rgba(10,10,10,0) 55%, rgba(10,10,10,0.75) 100%)' }}
+              style={{ background: 'linear-gradient(180deg, rgba(11, 11, 12,0) 55%, rgba(11, 11, 12,0.75) 100%)' }}
             />
             <div className="absolute bottom-3 left-4 right-4 md:hidden">
               <p className="font-serif text-white text-sm">Ekansh Kinger</p>
@@ -83,14 +83,14 @@ const VideoSection = () => {
                 whileInView={{ opacity: 1 }}
                 viewport={{ once: true }}
                 className="font-sans text-sm tracking-[0.2em] uppercase mb-3"
-                style={{ color: '#C9A96E' }}
+                style={{ color: '#C6B396' }}
               >
                 Social
               </motion.p>
               <h2 className="font-serif text-3xl lg:text-4xl font-bold uppercase tracking-wider text-white">
                 Watch Ekansh
               </h2>
-              <div className="h-[2px] w-16 mt-4 mb-4" style={{ backgroundColor: "#C9A96E" }} />
+              <div className="h-[2px] w-16 mt-4 mb-4" style={{ backgroundColor: "#A98B5F" }} />
               <p className="font-sans text-sm italic text-white/70">
                 Follow for Dubai's Most Actionable Real Estate Content
               </p>
@@ -121,14 +121,14 @@ const VideoSection = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.6, delay: 0.2 + i * 0.15 }}
-                  className="overflow-hidden rounded-2xl border border-white/10 hover:border-[#C9A96E]/40 transition-all bg-black/30 mx-auto w-full max-w-[360px]"
+                  className="overflow-hidden rounded-2xl border border-white/10 hover:border-[#A98B5F]/40 transition-all bg-black/30 mx-auto w-full max-w-[360px]"
                 >
                   <InstagramEmbed url={post.url} title={post.title} image={post.image} />
                   <a
                     href={post.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="block px-4 py-3 text-center font-sans text-xs uppercase tracking-wider text-white/80 hover:text-[#C9A96E] transition-colors border-t border-white/10"
+                    className="block px-4 py-3 text-center font-sans text-xs uppercase tracking-wider text-white/80 hover:text-[#C6B396] transition-colors border-t border-white/10"
                   >
                     View on Instagram →
                   </a>

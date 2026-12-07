@@ -39,7 +39,7 @@ const DubaiInsights = () => {
   const [email, setEmail] = useState("");
 
   return (
-    <div className="min-h-screen" style={{ backgroundColor: "#0A0A0A" }}>
+    <div className="min-h-screen" style={{ backgroundColor: "#0B0B0C" }}>
       <Seo
         title={pageMetadata.insights.title}
         description={pageMetadata.insights.description}
@@ -54,10 +54,10 @@ const DubaiInsights = () => {
         className="relative bg-cover bg-center md:bg-fixed pt-20 md:pt-24 pb-14 md:pb-20"
         style={{ backgroundImage: `url(${bgInsights})`, minHeight: "35vh" }}
       >
-        <div className="absolute inset-0" style={{ backgroundColor: "rgba(10,10,10,0.82)" }} />
+        <div className="absolute inset-0" style={{ backgroundColor: "rgba(11, 11, 12,0.82)" }} />
         <div className="relative z-10 container mx-auto px-5 md:px-6 flex flex-col items-center justify-center text-center" style={{ minHeight: "25vh" }}>
           <motion.p initial={{ opacity: 0, letterSpacing: "0.1em" }} animate={{ opacity: 1, letterSpacing: "0.3em" }} transition={{ duration: 0.8 }}
-            className="font-sans text-[10px] md:text-xs uppercase mb-3 md:mb-4" style={{ color: "#C9A96E" }}>Market Intelligence</motion.p>
+            className="font-sans text-[10px] md:text-xs uppercase mb-3 md:mb-4" style={{ color: "#C6B396" }}>Market Intelligence</motion.p>
           <motion.h1 initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.1 }}
             className="font-serif text-2xl sm:text-3xl md:text-5xl font-bold uppercase tracking-wider text-white mb-3 md:mb-4">
             What's Going On in Dubai
@@ -77,7 +77,7 @@ const DubaiInsights = () => {
               transition={{ duration: 0.6, delay: i * 0.1 }}
               className="rounded-xl border border-white/10 p-4 md:p-6 text-center backdrop-blur-sm hover:border-white/25 transition-all"
               style={{ backgroundColor: "rgba(17,17,17,0.85)" }}>
-              <stat.icon className="h-4 w-4 md:h-5 md:w-5 mx-auto mb-2 md:mb-3" style={{ color: "#C9A96E" }} />
+              <stat.icon className="h-4 w-4 md:h-5 md:w-5 mx-auto mb-2 md:mb-3" style={{ color: "#C6B396" }} />
               <p className="font-serif text-base md:text-2xl font-bold text-white">{stat.value}</p>
               <p className="font-sans text-[9px] md:text-xs mt-1 uppercase tracking-wider text-white/40">{stat.label}</p>
               <p className="font-sans text-[9px] md:text-[10px] mt-1 text-white/30">Source: {stat.source}</p>
@@ -89,7 +89,7 @@ const DubaiInsights = () => {
       {/* Articles */}
       <div className="container mx-auto px-5 md:px-6 pb-14 md:pb-20">
         <motion.p initial={{ opacity: 0, letterSpacing: "0.1em" }} whileInView={{ opacity: 1, letterSpacing: "0.2em" }} viewport={{ once: true }}
-          className="mb-2 text-center font-sans text-xs md:text-sm uppercase" style={{ color: "#C9A96E" }}>Insights</motion.p>
+          className="mb-2 text-center font-sans text-xs md:text-sm uppercase" style={{ color: "#C6B396" }}>Insights</motion.p>
         <motion.h2 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
           className="font-serif text-xl md:text-4xl font-bold uppercase tracking-wider text-white mb-8 md:mb-12 text-center">
           Latest Developments
@@ -105,10 +105,10 @@ const DubaiInsights = () => {
               </div>
               <div className="p-4 md:p-6">
                 <div className="flex items-center gap-2 md:gap-3 mb-2 md:mb-3">
-                  <span className="font-sans text-[10px] md:text-xs px-2 md:px-3 py-0.5 md:py-1 rounded-full" style={{ backgroundColor: "rgba(201,169,110,0.15)", color: "#C9A96E" }}>{article.category}</span>
+                  <span className="font-sans text-[10px] md:text-xs px-2 md:px-3 py-0.5 md:py-1 rounded-full" style={{ backgroundColor: "rgba(169,139,95,0.15)", color: "#C6B396" }}>{article.category}</span>
                   <span className="font-sans text-[10px] md:text-xs flex items-center gap-1 text-white/40"><Calendar className="h-2.5 w-2.5 md:h-3 md:w-3" /> {article.date}</span>
                 </div>
-                <h3 className="font-serif text-sm md:text-lg font-bold text-white mb-1 md:mb-2 group-hover:text-[#C9A96E] transition-colors leading-snug">{article.title}</h3>
+                <h3 className="font-serif text-sm md:text-lg font-bold text-white mb-1 md:mb-2 group-hover:text-[#C6B396] transition-colors leading-snug">{article.title}</h3>
                 <p className="font-sans text-xs md:text-sm leading-relaxed text-white/50 line-clamp-2">{article.excerpt}</p>
               </div>
             </motion.div></Link>
@@ -119,7 +119,7 @@ const DubaiInsights = () => {
       {/* Investment Hotspots */}
       <div className="container mx-auto px-5 md:px-6 pb-14 md:pb-20">
         <motion.p initial={{ opacity: 0, letterSpacing: "0.1em" }} whileInView={{ opacity: 1, letterSpacing: "0.2em" }} viewport={{ once: true }}
-          className="mb-2 text-center font-sans text-xs md:text-sm uppercase" style={{ color: "#C9A96E" }}>Trending Areas</motion.p>
+          className="mb-2 text-center font-sans text-xs md:text-sm uppercase" style={{ color: "#C6B396" }}>Trending Areas</motion.p>
         <motion.h2 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
           className="font-serif text-xl md:text-4xl font-bold uppercase tracking-wider text-white mb-8 md:mb-12 text-center">
           Areas Investors Ask About
@@ -135,7 +135,7 @@ const DubaiInsights = () => {
                 <p className="font-sans text-[10px] md:text-xs mt-0.5 md:mt-1 text-white/50">{h.highlight}</p>
               </div>
               <button type="button" onClick={() => openLeadForm({ formName: "area_enquiry", property: h.area, title: `Ask about ${h.area}`, variant: "short" })}
-                className="flex-shrink-0 ml-4 rounded-full border border-white/15 px-3 py-1.5 font-sans text-[10px] md:text-xs uppercase tracking-wider text-white/70 hover:border-[#C9A96E] hover:text-white transition-colors">
+                className="flex-shrink-0 ml-4 rounded-full border border-white/15 px-3 py-1.5 font-sans text-[10px] md:text-xs uppercase tracking-wider text-white/70 hover:border-[#A98B5F] hover:text-white transition-colors">
                 Ask about this area
               </button>
             </motion.div>
@@ -145,7 +145,7 @@ const DubaiInsights = () => {
 
       {/* Newsletter */}
       <section className="relative bg-cover bg-center md:bg-fixed" style={{ backgroundImage: `url(${bgCta})` }}>
-        <div className="absolute inset-0" style={{ backgroundColor: "rgba(10,10,10,0.8)" }} />
+        <div className="absolute inset-0" style={{ backgroundColor: "rgba(11, 11, 12,0.8)" }} />
         <div className="relative z-10 py-14 md:py-28">
           <div className="container mx-auto px-5 md:px-6 text-center">
             <motion.h2 initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
@@ -160,11 +160,11 @@ const DubaiInsights = () => {
               onSubmit={(e) => { e.preventDefault(); setEmail(""); }}
               className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto mt-8 md:mt-10">
               <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} required placeholder="Enter your email"
-                className="flex-1 px-4 md:px-5 py-3 md:py-3.5 rounded-full font-sans text-sm text-white border outline-none transition-colors focus:border-[#C9A96E]"
-                style={{ backgroundColor: "rgba(255,255,255,0.08)", borderColor: "rgba(201,169,110,0.3)" }} />
+                className="flex-1 px-4 md:px-5 py-3 md:py-3.5 rounded-full font-sans text-sm text-white border outline-none transition-colors focus:border-[#A98B5F]"
+                style={{ backgroundColor: "rgba(255,255,255,0.08)", borderColor: "rgba(169,139,95,0.3)" }} />
               <motion.button whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.97 }} type="submit"
                 className="px-6 md:px-8 py-3 md:py-3.5 rounded-full font-sans text-xs md:text-sm font-semibold uppercase tracking-wider md:tracking-widest flex items-center justify-center gap-2 transition-all"
-                style={{ backgroundColor: "#C9A96E", color: "#0A0A0A" }}>
+                style={{ backgroundColor: "#A98B5F", color: "#0B0B0C" }}>
                 <Send className="h-3.5 w-3.5 md:h-4 md:w-4" /> Follow
               </motion.button>
             </motion.form>
@@ -175,7 +175,7 @@ const DubaiInsights = () => {
       {/* FAQ */}
       <div className="container mx-auto px-5 md:px-6 py-14 md:py-20">
         <motion.p initial={{ opacity: 0, letterSpacing: "0.1em" }} whileInView={{ opacity: 1, letterSpacing: "0.2em" }} viewport={{ once: true }}
-          className="mb-2 text-center font-sans text-xs md:text-sm uppercase" style={{ color: "#C9A96E" }}>Knowledge Base</motion.p>
+          className="mb-2 text-center font-sans text-xs md:text-sm uppercase" style={{ color: "#C6B396" }}>Knowledge Base</motion.p>
         <motion.h2 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
           className="font-serif text-xl md:text-4xl font-bold uppercase tracking-wider text-white mb-8 md:mb-12 text-center">
           Frequently Asked Questions
@@ -190,7 +190,7 @@ const DubaiInsights = () => {
                 className="w-full flex items-center justify-between p-4 md:p-5 text-left">
                 <span className="font-sans text-xs md:text-sm font-medium text-white pr-3 md:pr-4">{faq.q}</span>
                 <ChevronDown className="h-3.5 w-3.5 md:h-4 md:w-4 flex-shrink-0 transition-transform duration-200"
-                  style={{ color: "#C9A96E", transform: openFaq === i ? "rotate(180deg)" : "rotate(0deg)" }} />
+                  style={{ color: "#C6B396", transform: openFaq === i ? "rotate(180deg)" : "rotate(0deg)" }} />
               </button>
               {openFaq === i && (
                 <div className="px-4 md:px-5 pb-4 md:pb-5">
@@ -205,7 +205,7 @@ const DubaiInsights = () => {
       {/* Source */}
       <div className="container mx-auto px-5 md:px-6 pb-8 md:pb-10 text-center">
         <p className="font-sans text-[10px] md:text-xs text-white/30">
-          Sources: <a href="https://dubailand.gov.ae" target="_blank" rel="noopener noreferrer" className="underline hover:text-[#C9A96E] transition-colors">Dubai Land Department (DLD)</a> H1 2026 transaction data; Khaleej Times (Sep 2026) for August 2026 prices. Figures change monthly — always check the latest DLD data.
+          Sources: <a href="https://dubailand.gov.ae" target="_blank" rel="noopener noreferrer" className="underline hover:text-[#C6B396] transition-colors">Dubai Land Department (DLD)</a> H1 2026 transaction data; Khaleej Times (Sep 2026) for August 2026 prices. Figures change monthly — always check the latest DLD data.
         </p>
       </div>
 

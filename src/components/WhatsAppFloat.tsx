@@ -37,7 +37,7 @@ const WhatsAppFloat = () => {
       whileHover={{ scale: 1.1 }}
       whileTap={{ scale: 0.9 }}
       className="hidden md:flex fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full items-center justify-center shadow-2xl"
-      style={{ backgroundColor: "#25D366", marginBottom: "env(safe-area-inset-bottom)" }}
+      style={{ backgroundColor: "#0B7A63", marginBottom: "env(safe-area-inset-bottom)" }}
       aria-label="Chat on WhatsApp"
     >
       <MessageCircle className="h-7 w-7 text-white" strokeWidth={2} />
