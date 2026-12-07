@@ -7,7 +7,7 @@ import share3 from "@/assets/optimized/insight-3-share.jpg.asset.json";
 
 export const insightArticles = [
   {
-    slug: "dubai-service-charges-explained", title: "Dubai Service Charges Explained, and How They Hit Your Yield", seoTitle: "Dubai Service Charges Explained | Yield Impact", category: "Rental income", image: insight2, share: share2.url, date: "2026-12-03", dateLabel: "3 December 2026",
+    slug: "dubai-service-charges-explained", title: "Dubai Service Charges Explained, and How They Hit Your Yield", seoTitle: "Dubai Service Charges Explained | Yield Impact", category: "Rental income", image: insight2, share: share2.url, date: "2026-12-03", dateLabel: "3 December 2026", updated: "2026-12-07", updatedLabel: "7 December 2026",
     excerpt: "Service charges are one of the biggest running costs of a Dubai property. Here is what they pay for, how they are approved, how to check a building's figure and what they do to your net yield.",
     sections: [
       { heading: "What service charges pay for", text: "Service charges are the annual fees owners pay to run and maintain the shared parts of a building or community, such as cleaning, security, landscaping, repairs, management and common-area utilities. They are calculated per square foot of your unit. Gulf News (updated February 2026) put the typical range at roughly AED 3 to AED 30 or more per square foot, with villas, amenity-heavy buildings and premium communities generally at the higher end." },
@@ -26,7 +26,7 @@ export const insightArticles = [
     ],
   },
   {
-    slug: "check-dubai-building-sale-prices", title: "How to Check a Dubai Building's Real Sale Prices Before You Buy", seoTitle: "Check Dubai Sale Prices | DLD, REST, DXBinteract", category: "Market data", image: insight1, share: share1.url, date: "2026-11-30", dateLabel: "30 November 2026",
+    slug: "check-dubai-building-sale-prices", title: "How to Check a Dubai Building's Real Sale Prices Before You Buy", seoTitle: "Check Dubai Sale Prices | DLD, REST, DXBinteract", category: "Market data", image: insight1, share: share1.url, date: "2026-11-30", dateLabel: "30 November 2026", updated: "2026-12-07", updatedLabel: "7 December 2026",
     excerpt: "Asking prices are what sellers hope for. Here is how to look up registered sale prices for a Dubai building using DLD open data, Dubai REST and DXBinteract.",
     sections: [
       { heading: "Why asking prices are not enough", text: "Listing portals show what sellers want, not what buyers paid. The Dubai Land Department (DLD) records the price of every registered sale, which makes it the better benchmark for a specific building. Checking those records before you make an offer helps you judge whether a price is in line with recent deals." },
@@ -45,7 +45,7 @@ export const insightArticles = [
     ],
   },
   {
-    slug: "ready-vs-off-plan-dubai-2026", title: "Ready vs Off-Plan in 2026: What the DLD Numbers Say", seoTitle: "Ready vs Off-Plan Dubai 2026 | DLD Data", category: "Market data", image: insight3, share: share3.url, date: "2026-11-26", dateLabel: "26 November 2026",
+    slug: "ready-vs-off-plan-dubai-2026", title: "Ready vs Off-Plan in 2026: What the DLD Numbers Say", seoTitle: "Ready vs Off-Plan Dubai 2026 | DLD Data", category: "Market data", image: insight3, share: share3.url, date: "2026-11-26", dateLabel: "26 November 2026", updated: "2026-12-07", updatedLabel: "7 December 2026",
     excerpt: "Off-plan still leads Dubai sales by count, but ready homes took a bigger share of the money in Q3 2026. Here is how to read the split.",
     sections: [
       { heading: "Off-plan still leads by count", text: "Trackers built on Dubai Land Department (DLD) registrations agree that off-plan remained the larger share of residential deals in Q3 2026. Savills put it at about 72% of sales by count, and Prop971's analysis of DLD open data at about 73%. In Q2 2026 Savills had the off-plan share at 77%, so the gap narrowed during the summer quarter." },
@@ -64,7 +64,7 @@ export const insightArticles = [
     ],
   },
   {
-    slug: "how-nris-buy-property-in-dubai", title: "How NRIs and Indian Residents Buy Property in Dubai", seoTitle: "How NRIs Buy Property in Dubai | Step-by-Step", category: "Indian investors", image: insight1, share: share1.url,
+    slug: "how-nris-buy-property-in-dubai", title: "How NRIs and Indian Residents Buy Property in Dubai", seoTitle: "How NRIs Buy Property in Dubai | Step-by-Step", category: "Indian investors", image: insight1, share: share1.url, date: "2026-11-25", dateLabel: "25 November 2026", updated: "2026-12-07", updatedLabel: "7 December 2026",
     excerpt: "Who can buy, how money can leave India, what it costs in Dubai, and the steps from shortlist to title deed.",
     sections: [
       { heading: "First, know which rules apply to you", text: "An NRI living abroad usually pays from overseas income or an NRE/NRO account, subject to Indian banking rules. A resident Indian sends money under the RBI's Liberalised Remittance Scheme (LRS), which allows up to USD 250,000 per person per financial year (April to March) for permitted purposes, including buying property abroad. Family members each have their own limit, so a couple can combine them for one purchase." },
@@ -85,7 +85,7 @@ export const insightArticles = [
     ],
   },
   {
-    slug: "dubai-off-plan-payment-plans-explained", title: "Dubai Off-Plan Payment Plans Explained", seoTitle: "Dubai Off-Plan Payment Plans | Explained", category: "Off-plan", image: insight2, share: share2.url,
+    slug: "dubai-off-plan-payment-plans-explained", title: "Dubai Off-Plan Payment Plans Explained", seoTitle: "Dubai Off-Plan Payment Plans | Explained", category: "Off-plan", image: insight2, share: share2.url, date: "2026-11-25", dateLabel: "25 November 2026", updated: "2026-12-07", updatedLabel: "7 December 2026",
     excerpt: "What 20/60/20 and post-handover plans really mean for your cash flow, and what to check before you sign.",
     sections: [
       { heading: "Reading a payment plan", text: "A plan such as 20/60/20 means 20% on booking, 60% during construction (usually tied to dates or build milestones) and 20% at handover. Post-handover plans spread part of the price over months or years after you receive the keys. The headline split matters less than the exact dates and amounts in your sales agreement." },
@@ -104,7 +104,7 @@ export const insightArticles = [
     ],
   },
   {
-    slug: "chelsea-residences-investor-guide", title: "Chelsea Residences: A Waterfront Buyer's Checklist", seoTitle: "Chelsea Residences Investor Guide | Dubai", category: "Waterfront", image: insight1, share: share1.url,
+    slug: "chelsea-residences-investor-guide", title: "Chelsea Residences: A Waterfront Buyer's Checklist", seoTitle: "Chelsea Residences Investor Guide | Dubai", category: "Waterfront", image: insight1, share: share1.url, date: "2026-11-25", dateLabel: "25 November 2026", updated: "2026-12-07", updatedLabel: "7 December 2026",
     excerpt: "What to check before buying a branded sea-view apartment in Dubai Maritime City.",
     sections: [
       { heading: "The project in brief", text: "[Chelsea Residences by DAMAC](/properties/damac-chelsea-residences) is a residential development in Dubai Maritime City created in partnership with Chelsea Football Club, which DAMAC describes as the world's first football-branded residential project. It is built as a cluster of towers with sea-facing apartments, and in 2026 DAMAC launched the sixth and final tower after the first five sold out, according to Gulf News and Khaleej Times. DAMAC has also launched a separate follow-on project, Chelsea Residences 2, in the same district.\n\nThis site lists one- to three-bedroom apartments from an indicative AED 2.5M, with an anticipated handover of Q4 2029. Handover timing can differ between towers, so always check the date in your own sales agreement." },
@@ -124,7 +124,7 @@ export const insightArticles = [
     ],
   },
   {
-    slug: "damac-islands-2-townhouse-guide", title: "DAMAC Islands 2: Comparing Waterfront Townhouses", seoTitle: "DAMAC Islands 2 Townhouse Guide | Dubai", category: "Off-plan", image: insight2, share: share2.url,
+    slug: "damac-islands-2-townhouse-guide", title: "DAMAC Islands 2: Comparing Waterfront Townhouses", seoTitle: "DAMAC Islands 2 Townhouse Guide | Dubai", category: "Off-plan", image: insight2, share: share2.url, date: "2026-11-25", dateLabel: "25 November 2026", updated: "2026-12-07", updatedLabel: "7 December 2026",
     excerpt: "Compare layouts, construction milestones and payment commitments before selecting a townhouse.",
     sections: [
       { heading: "What DAMAC Islands 2 is", text: "[DAMAC Islands 2](/properties/damac-islands-2) is a villa and townhouse community by DAMAC Properties in Dubailand, near the junction of Al Qudra Road and Emirates Road. It follows the first DAMAC Islands community and was launched in 2025 as one of DAMAC's master communities, built around a tropical island theme with lagoons, beaches and landscaped water features.\n\nThe community is released in clusters named after islands, such as Tahiti 2, Maldives 2, Seychelles 2, Bali 2, Bahamas 2 and Fiji 2, alongside others such as Antigua and Maui. Each cluster has its own release, prices and sometimes its own payment plan and handover date, so treat them as separate projects within one masterplan." },
@@ -145,7 +145,7 @@ export const insightArticles = [
     ],
   },
   {
-    slug: "emaar-oasis-villa-buying-guide", title: "The Oasis by Emaar: Planning a Villa Purchase", seoTitle: "The Oasis by Emaar Villa Guide | Dubai", category: "Villas", image: insight3, share: share3.url,
+    slug: "emaar-oasis-villa-buying-guide", title: "The Oasis by Emaar: Planning a Villa Purchase", seoTitle: "The Oasis by Emaar Villa Guide | Dubai", category: "Villas", image: insight3, share: share3.url, date: "2026-11-25", dateLabel: "25 November 2026", updated: "2026-12-07", updatedLabel: "7 December 2026",
     excerpt: "A practical look at villa selection, plot details and long-term ownership costs.",
     sections: [
       { heading: "The community in brief", text: "[The Oasis by Emaar](/properties/emaar-the-oasis-villas) is a master-planned villa and mansion community in Dubailand, launched by Emaar in June 2023 and planned around swimmable lagoons, canals, lakes and parks. It is one of Emaar's largest residential communities and is being delivered in separate districts, each with its own architecture, price point and handover date.\n\nThis site lists villas from an indicative AED 15M with an anticipated handover of Q2 2029. Because districts differ so much, the indicative price is only a starting point: ask for the current figures for the district and plot you are considering." },
@@ -166,7 +166,7 @@ export const insightArticles = [
     ],
   },
   {
-    slug: "dubai-property-golden-visa-guide", title: "Dubai Property Golden Visa: Eligibility Essentials", seoTitle: "Dubai Property Golden Visa | AED 2M Guide", category: "Golden Visa", image: insight1, share: share1.url,
+    slug: "dubai-property-golden-visa-guide", title: "Dubai Property Golden Visa: Eligibility Essentials", seoTitle: "Dubai Property Golden Visa | AED 2M Guide", category: "Golden Visa", image: insight1, share: share1.url, date: "2026-11-25", dateLabel: "25 November 2026", updated: "2026-12-07", updatedLabel: "7 December 2026",
     excerpt: "Understand the AED 2M property threshold and why eligibility must be checked before purchasing.",
     sections: [
       { heading: "What the property Golden Visa gives you", text: "The UAE Golden Visa for property investors is a 10-year, renewable residence visa. According to Gulf News, there is no minimum stay requirement, so you can keep it while living mainly outside the UAE. Holders can generally sponsor family members, subject to the residency authority's rules.\n\nIt is different from citizenship and from a work permit: it gives you the right to live in the UAE, and you still need the appropriate licence or employment to work. For many international buyers its value is the flexibility of a long-term residence base without having to renew every two years." },
@@ -186,7 +186,7 @@ export const insightArticles = [
     ],
   },
   {
-    slug: "dubai-rental-yields-gross-vs-net", title: "Dubai Rental Yields: Gross vs Net Returns", seoTitle: "Dubai Rental Yields | Gross vs Net Guide", category: "Rental income", image: insight2, share: share2.url,
+    slug: "dubai-rental-yields-gross-vs-net", title: "Dubai Rental Yields: Gross vs Net Returns", seoTitle: "Dubai Rental Yields | Gross vs Net Guide", category: "Rental income", image: insight2, share: share2.url, date: "2026-11-25", dateLabel: "25 November 2026", updated: "2026-12-07", updatedLabel: "7 December 2026",
     excerpt: "Learn to compare rental estimates after service charges, vacancy and maintenance.",
     sections: [
       { heading: "Calculate gross yield", text: "Gross yield is annual rent divided by purchase price, multiplied by 100. For example, AED 100,000 of annual rent on an AED 2,000,000 property gives a 5% gross yield before costs. This is an illustration, not a forecast." },
@@ -206,7 +206,7 @@ export const insightArticles = [
     ],
   },
   {
-    slug: "dubai-branded-residences-guide", title: "Branded Residences: What Are You Paying For?", seoTitle: "Dubai Branded Residences | Buyer Guide", category: "Branded living", image: insight3, share: share3.url,
+    slug: "dubai-branded-residences-guide", title: "Branded Residences: What Are You Paying For?", seoTitle: "Dubai Branded Residences | Buyer Guide", category: "Branded living", image: insight3, share: share3.url, date: "2026-11-25", dateLabel: "25 November 2026", updated: "2026-12-07", updatedLabel: "7 December 2026",
     excerpt: "Evaluate service standards, fees and comparable properties rather than assuming a brand premium.",
     sections: [
       { heading: "Dubai's branded market in numbers", text: "Dubai has the largest branded residences market in the world. Knight Frank's Residence Report 2026–27 counted 175 schemes in Dubai, 68 completed and 107 under development, more than double Miami in second place. Morgan's International Realty's report for the first half of 2026 counted 64,744 branded units across 183 developments as of 30 June 2026, up from 59,560 units across 175 developments at the end of 2025, and said the number of branded developments has more than tripled since 2020.\n\nThat growth is a sign of demand, and also a reminder that buyers now have far more choice. A brand that was rare a few years ago may now compete with several others in the same district." },

@@ -100,22 +100,22 @@ for (const p of properties) {
 }
 add({
   route: "/dubai-insights", ...pageMetadata.insights, crumbs: [{ name: "Dubai Insights", path: "/dubai-insights" }],
-  lastmod: insightArticles.map((a) => a.date).filter(Boolean).sort().pop(),
+  lastmod: insightArticles.map((a) => a.updated || a.date).filter(Boolean).sort().pop(),
   body: `<h1>Dubai Property Insights</h1><p>${esc(pageMetadata.insights.description)}</p>${articleList(insightArticles)}`,
 });
 for (const a of insightArticles) {
   const route = `/dubai-insights/${a.slug}`;
   const image = builtImage(a.image);
   add({
-    route, title: a.seoTitle, description: a.excerpt, image, type: "article", lastmod: a.date,
+    route, title: a.seoTitle, description: a.excerpt, image, type: "article", lastmod: a.updated || a.date,
     crumbs: [{ name: "Dubai Insights", path: "/dubai-insights" }, { name: a.title, path: route }],
     schemas: [{
       "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.excerpt, image,
-      ...(a.date ? { datePublished: a.date, dateModified: a.date } : {}),
+      ...(a.date ? { datePublished: a.date, dateModified: a.updated || a.date } : {}),
       author: { "@type": "Person", "@id": `${SITE_URL}/#person`, name: "Ekansh Kinger", jobTitle: "Real Estate Investment Advisor", url: `${SITE_URL}/` },
       mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}${route}` },
     }],
-    body: `<article><p>${esc(a.category)}</p><h1>${esc(a.title)}</h1>${a.dateLabel ? `<p><time datetime="${a.date}">Published ${esc(a.dateLabel)}</time> · Ekansh Kinger, RERA BRN 84711</p>` : ""}
+    body: `<article><p>${esc(a.category)}</p><h1>${esc(a.title)}</h1>${a.dateLabel ? `<p><time datetime="${a.date}">Published ${esc(a.dateLabel)}</time>${a.updatedLabel ? ` · Updated ${esc(a.updatedLabel)}` : ""} · Ekansh Kinger, RERA BRN 84711</p>` : ""}
 <p>${esc(a.excerpt)}</p>${a.sections.map((s) => `<h2>${esc(s.heading)}</h2>${articleHtml(s.text)}`).join("")}
 <p>General guidance, not financial, legal or tax advice. Verify current fees with DLD. Prices and availability can change; returns are not guaranteed.</p></article>
 <h2>Related articles</h2>${articleList(insightArticles.filter((x) => x.slug !== a.slug).slice(0, 3))}`,
@@ -190,7 +190,7 @@ fs.writeFileSync(path.join(dist, "_redirects"), [
 ].join("\n"));
 
 const sitemapPages = [...pages, { route: "/privacy" }].filter((p, i, all) => all.findIndex((x) => x.route === p.route) === i);
-const homeLastmod = insightArticles.map((a) => a.date).filter(Boolean).sort().pop();
+const homeLastmod = insightArticles.map((a) => a.updated || a.date).filter(Boolean).sort().pop();
 fs.writeFileSync(path.join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${sitemapPages.map((p) => {

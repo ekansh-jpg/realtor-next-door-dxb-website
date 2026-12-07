@@ -21,7 +21,7 @@ export default function InsightDetail() {
     <Seo title={article.seoTitle} description={article.excerpt} path={path} image={article.image} type="article"
       breadcrumbs={[{ name: "Dubai Insights", path: "/dubai-insights" }, { name: article.title, path }]}
       schema={{ "@context": "https://schema.org", "@type": "Article", headline: article.title, description: article.excerpt,
-        image: `${SITE_URL}${article.image}`, datePublished: article.date, dateModified: article.date,
+        image: `${SITE_URL}${article.image}`, datePublished: article.date, dateModified: article.updated ?? article.date,
         author: { "@type": "Person", "@id": `${SITE_URL}/#person`, name: "Ekansh Kinger", jobTitle: "Real Estate Investment Advisor", url: `${SITE_URL}/` },
         mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}${path}` } }} />
     <Navbar />
@@ -29,7 +29,7 @@ export default function InsightDetail() {
       <Button asChild variant="link" className="mb-6 p-0"><Link to="/dubai-insights"><ArrowLeft /> Dubai Insights</Link></Button>
       <p className="mb-3 text-xs uppercase text-primary">{article.category}</p>
       <h1 className="font-serif text-3xl font-bold leading-tight md:text-5xl">{article.title}</h1>
-      <time dateTime={article.date} className="mt-5 block text-sm text-muted-foreground">Published {article.dateLabel}</time>
+      <time dateTime={article.date} className="mt-5 block text-sm text-muted-foreground">Published {article.dateLabel}{article.updatedLabel ? ` · Updated ${article.updatedLabel}` : ""}</time>
       <img src={article.image} width={800} height={600} alt={`Dubai property landscape illustrating ${article.title}`} className="my-8 aspect-[16/9] w-full rounded-lg object-cover" fetchPriority="high" />
       <p className="mb-9 text-lg leading-relaxed text-muted-foreground">{article.excerpt}</p>
       <div className="space-y-9">{article.sections.map(section => <section key={section.heading}>
