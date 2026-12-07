@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { insightArticles } from "@/data/insights";
 import { SITE_URL } from "@/lib/seo";
 import { openLeadForm } from "@/lib/leads";
+import { articleParagraphs } from "@/lib/articleText";
 import authorImage from "@/assets/ekansh-portrait.webp";
 import NotFound from "./NotFound";
 
@@ -33,7 +34,11 @@ export default function InsightDetail() {
       <p className="mb-9 text-lg leading-relaxed text-muted-foreground">{article.excerpt}</p>
       <div className="space-y-9">{article.sections.map(section => <section key={section.heading}>
         <h2 className="mb-4 font-serif text-2xl font-semibold">{section.heading}</h2>
-        <p className="text-base leading-relaxed text-muted-foreground">{section.text}</p>
+        <div className="space-y-4">{articleParagraphs(section.text).map((para, i) => <p key={i} className="text-base leading-relaxed text-muted-foreground">
+          {para.map((seg, j) => !seg.href ? seg.text
+            : seg.href.startsWith("/") ? <Link key={j} to={seg.href} className="text-[#C9A96E] underline underline-offset-2 hover:text-white">{seg.text}</Link>
+            : <a key={j} href={seg.href} target="_blank" rel="noopener noreferrer" className="text-[#C9A96E] underline underline-offset-2 hover:text-white">{seg.text}</a>)}
+        </p>)}</div>
       </section>)}</div>
       <p className="mt-8 border-t border-border pt-5 text-xs leading-relaxed text-muted-foreground">General guidance, not financial, legal or tax advice. Verify current fees with DLD. Prices and availability can change; returns are not guaranteed.</p>
       <div className="my-6 flex flex-wrap gap-5 text-xs text-primary underline">

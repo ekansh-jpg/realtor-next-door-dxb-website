@@ -14,8 +14,9 @@ const root = process.cwd();
 const dist = path.join(root, "dist");
 
 const vite = await createServer({ server: { middlewareMode: true, hmr: false }, appType: "custom", logLevel: "error" });
-let insightArticles, properties, propertyFaqs, SITE_URL, pageMetadata, propertyMetadata;
+let insightArticles, properties, propertyFaqs, SITE_URL, pageMetadata, propertyMetadata, articleParagraphs;
 try {
+  ({ articleParagraphs } = await vite.ssrLoadModule("/src/lib/articleText.ts"));
   ({ insightArticles } = await vite.ssrLoadModule("/src/data/insights.ts"));
   ({ properties } = await vite.ssrLoadModule("/src/data/properties.ts"));
   ({ propertyFaqs } = await vite.ssrLoadModule("/src/data/faqs.ts"));
@@ -65,6 +66,10 @@ const propertyList = (items) =>
   `<ul>${items.map((p) => `<li><a href="/properties/${p.slug}">${esc(p.name)}</a> — ${esc(p.location)}, ${esc(p.type)}, from ${esc(p.priceFrom)} (${esc(p.status)}, handover ${esc(p.handover)})</li>`).join("")}</ul>`;
 const faqHtml = `<h2>Dubai Property FAQs</h2>${propertyFaqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join("")}`;
 
+const articleHtml = (text) =>
+  articleParagraphs(text).map((para) => `<p>${para.map((seg) => !seg.href ? esc(seg.text)
+    : `<a href="${esc(seg.href)}"${seg.href.startsWith("/") ? "" : ' rel="noopener noreferrer"'}>${esc(seg.text)}</a>`).join("")}</p>`).join("");
+
 const pages = [];
 const add = (p) => pages.push(p);
 
@@ -111,7 +116,7 @@ for (const a of insightArticles) {
       mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}${route}` },
     }],
     body: `<article><p>${esc(a.category)}</p><h1>${esc(a.title)}</h1>${a.dateLabel ? `<p><time datetime="${a.date}">Published ${esc(a.dateLabel)}</time> · Ekansh Kinger, RERA BRN 84711</p>` : ""}
-<p>${esc(a.excerpt)}</p>${a.sections.map((s) => `<h2>${esc(s.heading)}</h2><p>${esc(s.text)}</p>`).join("")}
+<p>${esc(a.excerpt)}</p>${a.sections.map((s) => `<h2>${esc(s.heading)}</h2>${articleHtml(s.text)}`).join("")}
 <p>General guidance, not financial, legal or tax advice. Verify current fees with DLD. Prices and availability can change; returns are not guaranteed.</p></article>
 <h2>Related articles</h2>${articleList(insightArticles.filter((x) => x.slug !== a.slug).slice(0, 3))}`,
   });
