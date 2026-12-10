@@ -11,7 +11,7 @@
     "address": { "@type": "PostalAddress", "addressLocality": "Dubai", "addressCountry": "AE" },
     "areaServed": ["Dubai", "Abu Dhabi", "Ras Al Khaimah"],
     "knowsLanguage": ["English", "Hindi"],
-    "sameAs": ["https://www.instagram.com/realtor_nextdoordxb", "https://www.linkedin.com/in/ekansh-kinger-7207341a6"]
+    "sameAs": ["https://www.instagram.com/realtor_nextdoordxb", "https://www.linkedin.com/in/ekansh-kinger-7207341a6", "https://x.com/EkanshKingerUAE"]
   },
   {
     "@context": "https://schema.org",
@@ -24,6 +24,6 @@
     "telephone": "+971544590555",
     "address": { "@type": "PostalAddress", "addressLocality": "Dubai", "addressCountry": "AE" },
     "knowsLanguage": ["English", "Hindi"],
-    "sameAs": ["https://www.instagram.com/realtor_nextdoordxb", "https://www.linkedin.com/in/ekansh-kinger-7207341a6"]
+    "sameAs": ["https://www.instagram.com/realtor_nextdoordxb", "https://www.linkedin.com/in/ekansh-kinger-7207341a6", "https://x.com/EkanshKingerUAE"]
   }
 ]

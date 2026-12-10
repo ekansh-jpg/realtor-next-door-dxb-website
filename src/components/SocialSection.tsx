@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { Phone, Instagram, MessageCircle, Linkedin } from "lucide-react";
+import XIcon from "@/components/icons/XIcon";
 import eventBg from "@/assets/event-crowd.webp";
 
 const socials = [
@@ -7,6 +8,7 @@ const socials = [
   { platform: "WhatsApp", handle: "+971 54 459 0555", url: "https://wa.me/971544590555", Icon: MessageCircle },
   { platform: "Instagram", handle: "@realtor_nextdoordxb", url: "https://www.instagram.com/realtor_nextdoordxb", Icon: Instagram },
   { platform: "LinkedIn", handle: "Ekansh Kinger", url: "https://www.linkedin.com/in/ekansh-kinger-7207341a6", Icon: Linkedin },
+  { platform: "X", handle: "@EkanshKingerUAE", url: "https://x.com/EkanshKingerUAE", Icon: XIcon },
 ];
 
 const SocialSection = () => {
@@ -54,7 +56,7 @@ const SocialSection = () => {
             through any of these channels — I'm always happy to connect.
           </motion.p>
 
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 max-w-6xl mx-auto">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5 max-w-6xl mx-auto">
             {socials.map((social, i) => (
               <motion.a
                 key={social.platform}

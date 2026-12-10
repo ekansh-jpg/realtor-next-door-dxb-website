@@ -3,6 +3,7 @@ import Seo from "@/components/Seo";
 import { pageMetadata } from "@/lib/seo";
 import { motion } from "framer-motion";
 import { Phone, Instagram, Send, MapPin, Clock, ChevronDown, CheckCircle2, AlertCircle, Loader2, MessageCircle } from "lucide-react";
+import XIcon from "@/components/icons/XIcon";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import LeadForm from "@/components/leads/LeadForm";
@@ -136,6 +137,7 @@ const Contact = () => {
               { label: "Call Me", value: "+971 54 459 0555", href: "tel:+971544590555", iconEl: <Phone className="h-4 w-4 md:h-5 md:w-5" style={{ color: "#C6B396" }} /> },
               { label: "WhatsApp", value: "+971 54 459 0555", href: "https://wa.me/971544590555", iconEl: <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" className="h-5 w-5 md:h-6 md:w-6" /> },
               { label: "Instagram", value: "@realtor_nextdoordxb", href: "https://www.instagram.com/realtor_nextdoordxb", iconEl: <Instagram className="h-4 w-4 md:h-5 md:w-5" style={{ color: "#C6B396" }} /> },
+              { label: "X", value: "@EkanshKingerUAE", href: "https://x.com/EkanshKingerUAE", iconEl: <XIcon className="h-4 w-4 md:h-5 md:w-5" style={{ color: "#C6B396" }} /> },
               { label: "Location", value: "Dubai, UAE", href: "#", iconEl: <MapPin className="h-4 w-4 md:h-5 md:w-5" style={{ color: "#C6B396" }} /> },
             ].map((item) => (
               <a key={item.label} href={item.href} target={item.href.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer"

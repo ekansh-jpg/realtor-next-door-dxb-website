@@ -86,8 +86,8 @@ const Seo = ({
       <meta property="og:image:alt" content={title} />
 
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:site" content="@realtor_nextdoordxb" />
-      <meta name="twitter:creator" content="@realtor_nextdoordxb" />
+      <meta name="twitter:site" content="@EkanshKingerUAE" />
+      <meta name="twitter:creator" content="@EkanshKingerUAE" />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={img} />

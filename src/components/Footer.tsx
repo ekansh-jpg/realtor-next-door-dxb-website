@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Instagram, Phone, Linkedin, MessageCircle } from "lucide-react";
 import { Link } from "react-router-dom";
+import XIcon from "@/components/icons/XIcon";
 
 const footerLinks = [
   { label: "Home", to: "/" },
@@ -70,6 +71,10 @@ const Footer = () => {
                 className="block font-sans text-xs md:text-sm text-white/50 hover:text-white transition-colors">
                 @realtor_nextdoordxb
               </a>
+              <a href="https://x.com/EkanshKingerUAE" target="_blank" rel="noopener noreferrer"
+                className="block font-sans text-xs md:text-sm text-white/50 hover:text-white transition-colors">
+                X: @EkanshKingerUAE
+              </a>
               <p className="font-sans text-xs md:text-sm text-white/50">Dubai, United Arab Emirates</p>
               <p className="font-sans text-xs md:text-sm text-white/50">Languages: English &amp; Hindi</p>
             </div>
@@ -79,6 +84,7 @@ const Footer = () => {
                 { href: "tel:+971544590555", icon: <Phone className="h-4 w-4" />, label: "Call" },
                 { href: "https://www.instagram.com/realtor_nextdoordxb", icon: <Instagram className="h-4 w-4" />, label: "Instagram" },
                 { href: "https://www.linkedin.com/in/ekansh-kinger-7207341a6", icon: <Linkedin className="h-4 w-4" />, label: "LinkedIn" },
+                { href: "https://x.com/EkanshKingerUAE", icon: <XIcon className="h-4 w-4" />, label: "X" },
                 { href: "https://wa.me/971544590555", icon: <MessageCircle className="h-4 w-4" />, label: "WhatsApp" },
               ].map((s, i) => (
                 <motion.a
